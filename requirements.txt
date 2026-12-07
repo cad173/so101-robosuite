@@ -1,0 +1,7 @@
+# Simulation runtime versions verified in the Python 3.10 robosuite environment.
+mujoco==3.17.0
+numpy==1.26.4
+opencv-python==4.11.0.86
+robosuite==1.5.2
+scipy==1.15.3
+ultralytics==8.4.227
